@@ -56,6 +56,18 @@ The Lambda function returns a JSON response containing:
 
 
 
+\### Live API
+
+
+
+Function URL:
+
+
+
+https://n4zg5f6pdcr4goxhtk4avw5wfy0pfoeo.lambda-url.ap-south-1.on.aws/
+
+
+
 \## API Response
 
 
